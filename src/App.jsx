@@ -1,6 +1,5 @@
 import { useEffect, useState } from "react";
 import QuoteView from "./QuoteView/QuoteView";
-import "./App.css";
 
 const fetchAdvice = async (setQuote) => {
   try {
