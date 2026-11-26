@@ -1,10 +1,10 @@
 import QuoteCard from "./QuoteCard";
 
-function QuoteView() {
+function QuoteView({ quote, onFetchAdvice }) {
   
   return (
     <div className="quote-view">
-      <QuoteCard />
+      <QuoteCard quote={quote} onFetchAdvice={onFetchAdvice} />
     </div>
   );
 }

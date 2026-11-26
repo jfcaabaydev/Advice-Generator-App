@@ -1,15 +1,22 @@
 import patternDivider from "../assets/pattern-divider-desktop.svg";
 import diceIcon from "../assets/icon-dice.svg";
 
-function QuoteCard() {
-  
+function QuoteCard({ quote, onFetchAdvice }) {
+  if (!quote) {
+    return <div className="quote-card">Loading advice...</div>;
+  }
+ 
   return (
     <div className="quote-card">
-      <h2 className="advice-id"></h2>
-      <p className="advice-quote"></p>
-      <img src={patternDivider} alt="" />
-      <button className="quote-btn">
-        <img src={diceIcon} alt="" />
+      <h2 className="quote-id">Advice #{quote.slip.id}</h2>
+      <p className="quote-advice">{quote.slip.advice}</p>
+      <img src={patternDivider} alt="Pattern Divider" />
+      <button
+        className="quote-btn"
+        onClick={onFetchAdvice}
+        aria-label="Generate new advice"
+      >
+        <img src={diceIcon} alt="Dice Icon" />
       </button>
     </div>
   );
