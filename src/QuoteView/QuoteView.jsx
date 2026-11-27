@@ -1,4 +1,5 @@
 import QuoteCard from "./QuoteCard";
+import './QuoteView.css';
 
 function QuoteView({ quote, onFetchAdvice }) {
   
