@@ -1,5 +1,5 @@
 /* index.css */
-@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@800&display=swap');
 
 /* Color Variables */
 :root {
@@ -7,6 +7,8 @@
   --color-bg: #0B132B;
   --color-card-bg: #3A506B;
   --color-accent: #5BC0BE;
+  --color-accent-hover: #40A8A6;
+  --shadow-card: 0 20px 40px rgba(0, 0, 0, 0.30);
 }
 
 /* Global resets */
